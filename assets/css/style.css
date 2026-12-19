@@ -1,0 +1,404 @@
+/*
+========================================
+Nama file : Kelas_UAS_07TPLE007_Nyoman_Astika.php
+Nama mahasiswa: NYOMAN ASTIKA
+Tanggal uas : 19 Desember 2026
+Kelas : 07TPLE007
+========================================
+*/
+
+:root {
+    --ink: #1c1917;
+    --muted: #6b6258;
+    --paper: #f3eee4;
+    --panel: #fffdf8;
+    --line: #e4d9c8;
+    --forest: #1e3d32;
+    --forest-2: #2f5b48;
+    --gold: #c4a35a;
+    --gold-soft: #f4e6c0;
+    --ok: #166534;
+    --ok-bg: #dcfce7;
+    --off: #9a3412;
+    --off-bg: #ffedd5;
+    --error: #9f1239;
+    --error-bg: #ffe4e6;
+    --shadow: 0 16px 40px rgba(30, 61, 50, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Outfit", "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top right, rgba(196, 163, 90, 0.18), transparent 28%),
+        linear-gradient(180deg, var(--paper), #ece4d4);
+    color: var(--ink);
+    min-height: 100vh;
+}
+
+h1,
+h2,
+.brand strong {
+    font-family: "Fraunces", Georgia, serif;
+}
+
+a {
+    color: var(--forest-2);
+}
+
+.app-shell {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background: linear-gradient(180deg, var(--forest), #142820);
+    color: #f8f4ea;
+    padding: 28px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.brand {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.brand-mark {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: var(--gold);
+    color: var(--forest);
+    font-weight: 700;
+}
+
+.brand small,
+.sidebar-note,
+.eyebrow {
+    color: #d7cbb6;
+    display: block;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #f3eee4;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+}
+
+.menu a.aktif,
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(196, 163, 90, 0.4);
+}
+
+.sidebar-note {
+    margin-top: auto;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.konten {
+    padding: 28px 36px 20px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.topbar h1 {
+    margin: 4px 0 0;
+    font-size: 34px;
+}
+
+.eyebrow {
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.stat-card,
+.panel,
+.alert {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.stat-card {
+    padding: 18px;
+}
+
+.stat-card span,
+.stat-card small {
+    color: var(--muted);
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.stat-card.accent {
+    background: linear-gradient(180deg, #fffaf0, var(--gold-soft));
+}
+
+.panel {
+    padding: 18px;
+}
+
+.panel-lead {
+    color: var(--muted);
+    margin-top: 0;
+}
+
+.filter-bar,
+.form-grid {
+    display: grid;
+    gap: 14px;
+}
+
+.filter-bar {
+    grid-template-columns: 2fr 1fr 1fr auto auto;
+    align-items: end;
+    margin-bottom: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field.grow {
+    min-width: 0;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 12px;
+    padding: 11px 12px;
+    font: inherit;
+    color: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid rgba(47, 91, 72, 0.25);
+    border-color: var(--forest-2);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 12px;
+    padding: 11px 16px;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.btn-primer,
+.btn-gelap {
+    background: var(--forest);
+    color: #fff;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--forest);
+    border: 1px solid var(--line);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.tabel-barang {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabel-barang th,
+.tabel-barang td {
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+}
+
+.tabel-barang th {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.tabel-barang code {
+    background: #efe7d6;
+    padding: 3px 7px;
+    border-radius: 8px;
+}
+
+.kosong {
+    text-align: center;
+    color: var(--muted);
+    padding: 28px !important;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.badge-ok {
+    background: var(--ok-bg);
+    color: var(--ok);
+}
+
+.badge-off {
+    background: var(--off-bg);
+    color: var(--off);
+}
+
+.aksi {
+    display: flex;
+    gap: 10px;
+}
+
+.tautan-edit,
+.tautan-hapus {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.tautan-hapus {
+    color: var(--error);
+}
+
+.form-panel {
+    max-width: 760px;
+}
+
+.form-grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+.form-aksi {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+}
+
+.alert {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+}
+
+.alert-sukses {
+    background: var(--ok-bg);
+    color: var(--ok);
+}
+
+.alert-error {
+    background: var(--error-bg);
+    color: var(--error);
+}
+
+.alert ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.pesan-error-field {
+    color: var(--error);
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+input.tidak-valid,
+select.tidak-valid {
+    border-color: var(--error);
+}
+
+.app-footer {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media (max-width: 980px) {
+    .app-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .menu {
+        flex-direction: row;
+    }
+
+    .sidebar-note {
+        display: none;
+    }
+
+    .stat-grid,
+    .filter-bar,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
